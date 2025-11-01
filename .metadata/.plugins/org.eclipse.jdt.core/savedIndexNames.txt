@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\LENOVO\Desktop\MoezJedidi_LSI3_DevAppReparties_TP3_2\.metadata\.plugins\org.eclipse.jdt.core
+2988992062.index
+2549968198.index
+1865797976.index
